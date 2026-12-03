@@ -21,7 +21,7 @@ leg_role: spec
 source_repository: opensoft/openCRM-spec
 submodule_path: "spec"
 
-commit: "caaf6084d5b8ee65da2af8cbf14f38c0ce7be7ee"
+commit: "07decb60e543a4ac3229e8a0b3596d2a40a8853c"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "94b690e724c50fafb63d16d31533f4c00300453940c648d16e2e9bec135e777c"
+  tree_sha256: "a0f344632ca1b2af3a988f8efbb1dc4eb3577fcf1dc770f52c78b8525dcf860d"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"
