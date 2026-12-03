@@ -173,3 +173,7 @@ Everything under `scripts/`, plus `contracts/repository-naming.yaml` and
 `contracts/shape-pin.yaml`. Edit them upstream, not here — a local edit is
 reported as drift. `AGENTS.md` and `CLAUDE.md` have no row and are this
 project's own.
+
+## License
+
+This assembly repository is licensed under [Apache License 2.0](LICENSE). The submodules carry their own licenses. [OpenCRM specifications](https://github.com/opensoft/openCRM-spec) use Apache 2.0. The [code repository](https://github.com/opensoft/openCRM-code) uses AGPL 3.0.
